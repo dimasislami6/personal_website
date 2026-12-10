@@ -3,156 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profil Biodata</title>
+    <meta name="description" content="Profil pribadi dan portofolio Dimas Islami Putra Arifin.">
+    <title>Profil | Dimas Islami Putra Arifin</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- SECTION 1: NAVBAR -->
+    <header class="site-header">
+        <div class="nav-container">
+            <a class="brand" href="#home">My<span>Profile</span></a>
 
-    <!-- SECTION 1: MENU -->
-    <header>
-        <table width="100%">
-            <tr>
-                <td>
-                    <h2>MyProfile</h2>
-                </td>
-                <td align="right">
-                    <nav>
-                        <a href="#home">Home</a> |
-                        <a href="#biodata">Biodata</a> |
-                        <a href="#portofolio">Portofolio</a>
-                    </nav>
-                </td>
-            </tr>
-        </table>
+            <nav class="main-nav" aria-label="Navigasi utama">
+                <a href="#home">Home</a>
+                <a href="#biodata">Biodata</a>
+                <a href="#portofolio">Portofolio</a>
+            </nav>
+        </div>
     </header>
 
-    <hr>
-
-    <!-- SECTION 2: JUDUL DAN GAMBAR -->
     <main>
-        <section id="home">
-            <table width="100%">
-                <tr>
-                    <td width="60%">
-                        <h1>Halo, Saya Dimas</h1>
-                        <h3>Web Developer Pemula</h3>
-                        <p>
-                            Selamat datang di halaman profil pribadi saya.
-                            Saya sedang belajar pengembangan website
-                            menggunakan HTML, CSS, dan JavaScript.
-                        </p>
-                        <a href="#biodata">Lihat Biodata</a>
-                    </td>
+        <!-- SECTION 2: HERO -->
+        <section class="hero section-container" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">HALO, SELAMAT DATANG</p>
+                <h1>Saya <span>Dimas</span>,<br>Junior Web Developer.</h1>
+                <p class="hero-description">
+                    Selamat datang di halaman profil pribadi saya. Saya sedang belajar
+                    pengembangan website menggunakan HTML, CSS, dan JavaScript.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#biodata">Lihat Biodata</a>
+                    <a class="button button-secondary" href="#portofolio">Lihat Portofolio</a>
+                </div>
+            </div>
 
-                    <td align="center">
-                        <img
-                            src="https://placehold.co/350x200?text=350+x+200"
-                            alt="Foto Profil"
-                            width="200"
-                        >
-                    </td>
-                </tr>
-            </table>
+            <div class="hero-visual">
+                <div class="photo-frame">
+                    <!-- Ganti src di bawah dengan foto profesional kamu -->
+                    <img
+                        src="img/dims.jpeg"
+                        alt="Foto profil Dimas"
+                    >
+                </div>
+                <div class="photo-accent" aria-hidden="true"></div>
+                <span class="photo-caption">Let's build something great.</span>
+            </div>
         </section>
-
-        <hr>
 
         <!-- SECTION 3: BIODATA -->
-        <section id="biodata">
-            <h2>Biodata Saya</h2>
-            <p>Berikut adalah informasi singkat mengenai diri saya.</p>
+        <section class="section-container content-section" id="biodata">
+            <div class="section-heading">
+                <p class="eyebrow">KENALI SAYA</p>
+                <h2>Biodata <span>Saya</span></h2>
+                <p>Berikut adalah informasi singkat mengenai diri saya.</p>
+            </div>
 
-            <table border="1" width="100%">
-                <tr>
-                    <td>
-                        <h3>Nama Lengkap</h3>
-                        <p>Dimas Islami Putra Arifin</p>
-                    </td>
-
-                    <td>
-                        <h3>Tempat, Tanggal Lahir</h3>
-                        <p>Surabaya, 10 Agustus 2003</p>
-                    </td>
-
-                    <td>
-                        <h3>Alamat</h3>
-                        <p>[Alamat Lengkap]</p>
-                    </td>
-                </tr>
-
-                <tr>
-                    <td>
-                        <h3>Pendidikan</h3>
-                        <p>Sarjana Terapan Teknik Komputer</p>
-                    </td>
-
-                    <td>
-                        <h3>Hobi</h3>
-                        <p>Basket, Lari, Gym</p>
-                    </td>
-
-                    <td>
-                        <h3>Email</h3>
-                        <p>dimasislami6@gmail.com</p>
-                    </td>
-                </tr>
-            </table>
+            <div class="biodata-grid">
+                <article class="info-card">
+                    <span class="info-number">01</span>
+                    <h3>Nama Lengkap</h3>
+                    <p>Dimas Islami Putra Arifin</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-number">02</span>
+                    <h3>Tempat, Tanggal Lahir</h3>
+                    <p>Surabaya, 10 Agustus 2003</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-number">03</span>
+                    <h3>Alamat</h3>
+                    <p>Kota Surabaya</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-number">04</span>
+                    <h3>Pendidikan</h3>
+                    <p>Sarjana Terapan Teknik Komputer</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-number">05</span>
+                    <h3>Hobi</h3>
+                    <p>Basket, Lari, Gym</p>
+                </article>
+                <article class="info-card">
+                    <span class="info-number">06</span>
+                    <h3>Email</h3>
+                    <p><a href="mailto:dimasislami6@gmail.com">dimasislami6@gmail.com</a></p>
+                </article>
+            </div>
         </section>
 
-        <hr>
-        
         <!-- SECTION 4: PORTOFOLIO -->
-        <section id="portofolio">
-            <h2 align="center">Portofolio</h2>
+        <section class="portfolio-section" id="portofolio">
+            <div class="section-container content-section">
+                <div class="section-heading section-heading-centered">
+                    <p class="eyebrow">APA YANG SAYA KERJAKAN</p>
+                    <h2>Porto<span>folio</span></h2>
+                    <p>Beberapa proyek dan latihan yang pernah saya kerjakan.</p>
+                </div>
 
-            <table width="100%" border="1" cellpadding="5" cellspacing="10">
-            <tr>
-            <!-- PROYEK 1 -->
-                <td align="center" width="33%">
-                    <img
-                    src="https://placehold.co/350x200?text=350+x+200"
-                    alt="Gambar Proyek 1"
-                    width="100%"
-                    >
-                    <h4>Proyek 1</h4>
-                    <p>Deskripsi proyek 1.</p>
-                </td>
+                <div class="portfolio-grid">
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="img/porto1.png" alt="Pratinjau Proyek 1">
+                            <span class="project-tag">Project 01</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Portal Magang</h3>
+                            <p>Membuat portal magang sederhana menggunakan HTML dan CSS (bootstrap)</p>
+                            <a href="#home" class="project-link">Kembali ke atas <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
 
-                <!-- PROYEK 2 -->
-                <td align="center" width="33%">
-                    <img
-                    src="https://placehold.co/350x200?text=350+x+200"
-                    alt="Gambar Proyek 2"
-                    width="100%"
-                    >
-                    <h4>Proyek 2</h4>
-                    <p>Deskripsi proyek 2.</p>
-                </td>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="img/porto2.png" alt="Pratinjau Proyek 2">
+                            <span class="project-tag">Project 02</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Website Kedai Kopi</h3>
+                            <p>Membuat website responsive untuk kedai kopi menggunakan HTML, CSS, JavaScript</p>
+                            <a href="#home" class="project-link">Kembali ke atas <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
 
-                <!-- PROYEK 3 -->
-                <td align="center" width="33%">
-                    <img
-                    src="https://placehold.co/350x200?text=350+x+200"
-                    alt="Gambar Proyek 3"
-                    width="100%"
-                    >
-                    <h4>Proyek 3</h4>
-                    <p>Deskripsi proyek 3.</p>
-                </td>
-            </tr>
-            </table>
+                    <article class="project-card">
+                        <div class="project-image">
+                            <img src="img/porto3.png" alt="Pratinjau Proyek 3">
+                            <span class="project-tag">Project 03</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Website Sport Center</h3>
+                            <p>Website untuk sewa lapangan olahraga untuk sebuah Sport Center di Surabaya</p>
+                            <a href="#home" class="project-link">Kembali ke atas <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
-
-
     </main>
 
-    <hr>
-
-    <!-- FOOTER -->
-    <footer>
-        <p align="center">
-            &copy; 2026 MyProfile. All Rights Reserved.
-        </p>
+    <footer class="site-footer">
+        <p>&copy; 2026 MyProfile. All Rights Reserved.</p>
     </footer>
-
 </body>
 </html>
